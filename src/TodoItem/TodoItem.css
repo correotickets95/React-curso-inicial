@@ -1,0 +1,59 @@
+.TodoItem{
+    background-color: rgba(189, 189, 189, 0.5);
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0px 5px 50px rgba(32, 35, 45, 0.15);
+    width: 30%;
+    margin-top: 0;
+    margin-left: auto;
+    margin-right: auto;
+  padding:  20px;
+}
+
+.TodoItem-p{
+    width: calc(100% - 120px);
+    font-size: 18px;
+    line-height: 24px;
+    font-weight: 400;
+}
+
+.TodoItem-p--complete{
+    text-decoration: line-through;
+}
+
+.Icon{
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 48px;
+    width: 48px;
+    font-weight: bold;
+}
+
+.Icon-check {
+    position: absolute;
+    left: 12px;
+}
+
+.Icon-check:hover {
+    color: rgb(6, 143, 6);
+    border-radius: 25px;
+}
+
+.Icon-check--active {
+    color: rgb(6, 143, 6);
+}
+
+.Icon-delete {
+    position: absolute;
+    top: -15px;
+    right: 0;
+}
+
+.Icon-delete:hover {
+    color: red;
+    border-radius: 25px;
+}

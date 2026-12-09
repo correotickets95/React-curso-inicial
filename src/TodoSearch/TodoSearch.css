@@ -1,0 +1,27 @@
+.search-input{
+    text-align: center;
+    padding:  20px;
+    font-weight: normal;
+    background-color: rgba(189, 189, 189, 0.5);
+    margin: 0 auto; /* centrado del DIV*/
+    width: 30%;
+    margin-bottom: 0;
+}
+
+input{
+    width: 50%;
+    padding: 10px 15px;
+    font-size: 16px;
+    border: 2px solid #ccc;
+    border-radius: 25px;
+    outline: none;
+    transition: border-color 0.3s ease;
+}
+
+input:hover{
+    border-color: #007bff;
+}
+
+input:focus{
+    border-color: #007bff;
+}

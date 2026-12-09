@@ -1,0 +1,103 @@
+form{
+    background-color: bisque;
+    padding: 20px;
+    width: 40%;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+}
+
+leable{
+    text-align: center;
+    font-weight: bold;
+    font-size: 20px;
+    color: black;
+    margin-bottom: 2%;
+}
+textarea{
+    background-color: aliceblue;
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    height: 70px;
+    margin-bottom: 5x;
+    border: 2px solid #707070;
+    border-radius: 5px;
+    background-color: rgb(255, 218, 173);
+}
+
+textarea:focus{
+    outline-color: rgb(0, 225, 255);
+}
+
+.divTrash{
+    display: flex;
+    justify-content: flex-end;
+}
+
+.btntrash{
+    background-color: bisque;
+    border: none;
+}
+.IconTrash{
+    justify-content: center;
+    color: red;
+}
+
+.TodoBotones{
+    display: flex;
+    margin-top: 10px;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.TodoCancel{
+    background-color: white;
+    border: 1px dotted rgb(206, 0, 0);
+    color: rgb(206, 0, 0);
+    padding: 12 px 28px;
+    border-radius: 5px;
+    width: 15%;
+    height: 50px;
+    font-size: 15px;
+    display: block;
+    margin-left: 30%;
+}
+
+.TodoCancel:hover{
+    background-color: rgb(206, 0, 0);
+    border: 1px solid rgb(206, 0, 0);
+    color: white;
+    padding: 12 px 28px;
+    border-radius: 5px;
+    width: 15%;
+    height: 50px;
+    font-size: 15px;
+    display: block;
+    margin-left: 30%;
+}
+
+.TodoInsert{
+    background-color: rgb(76, 184, 226);
+    border: none;
+    padding: 12 px 28px;
+    border-radius: 5px;
+    width: 15%;
+    height: 50px;
+    font-size: 15px;
+    display: block;
+    margin-right: 30%;
+}
+
+.TodoInsert:hover{
+    background-color: rgb(76, 184, 226);
+    border: 1px solid white;
+    color: white;
+    padding: 12 px 28px;
+    border-radius: 5px;
+    width: 15%;
+    height: 50px;
+    font-size: 15px;
+    display: block;
+    margin-right: 30%;
+}

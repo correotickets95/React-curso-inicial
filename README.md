@@ -1,3 +1,5 @@
+El proyecto inicia con el comando npm start en GIT
+
 # Repositorio base del Curso de Introducción a React.js en Platzi
 
 ¡Hola, Platzinauta!
