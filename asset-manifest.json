@@ -1,0 +1,14 @@
+{
+  "files": {
+    "main.css": "/React-curso-inicial/static/css/main.c8db290a.css",
+    "main.js": "/React-curso-inicial/static/js/main.b748ce28.js",
+    "static/media/hi.gif": "/React-curso-inicial/static/media/hi.4d44675e5d2248e171be.gif",
+    "index.html": "/React-curso-inicial/index.html",
+    "main.c8db290a.css.map": "/React-curso-inicial/static/css/main.c8db290a.css.map",
+    "main.b748ce28.js.map": "/React-curso-inicial/static/js/main.b748ce28.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.c8db290a.css",
+    "static/js/main.b748ce28.js"
+  ]
+}
